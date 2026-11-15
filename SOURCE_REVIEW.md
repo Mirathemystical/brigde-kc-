@@ -20,3 +20,11 @@ Every retained record has a provider URL, review outcome and next-confirmation g
 
 ## Ongoing maintenance
 Recheck waiting lists, fees, funding and program cohorts before relying on them. Update a record's lastChecked only after reviewing the evidence. Keep provider sources and a precise note about what was checked.
+
+## November 15 follow-up
+- Retrieved sources for all 43 previously incomplete listings. Retrieval alone did not upgrade review status. Eleven requests failed (nine HTTP 403 and two obsolete URLs).
+- Replaced obsolete CSL food and Missouri HSE test-taker links with official current pages.
+- Reviewed MCPL service list, Kansas City Public Library homepage and Hope House homepage. Library homepage reports computer/printing outage; listed as a dated availability warning.
+- KCPS page exposed no current class details. Removed unsupported subjects, fee, orientation, location and direct-phone claims pending confirmation.
+- i.c.stars national site still says 14 weeks and KC application says 16. Specific cohort duration remains unresolved.
+- Live browser checks passed quiz submission, saved training-plan restoration after reload, search match, empty state and reset to 73 listings. Browser viewport controls unavailable, so mobile layout remains unverified.
